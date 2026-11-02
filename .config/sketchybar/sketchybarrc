@@ -24,6 +24,11 @@ sketchybar --add event aerospace_workspace_change \
            --add event window_focus \
            --add event title_change
 
+# Hide the bar when the frontmost window is in macOS native fullscreen
+sketchybar --add item fullscreen left \
+           --set fullscreen drawing=off script="$PLUGIN_DIR/fullscreen.sh" \
+           --subscribe fullscreen space_change front_app_switched system_woke
+
 ##### Adding Left Items #####
 #
 #
