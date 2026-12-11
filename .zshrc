@@ -16,6 +16,6 @@ export ANDROID_HOME=/usr/local/opt/android-sdk
 source $ZSH/oh-my-zsh.sh
 source ~/.functions
 source ~/.ffmpeg
-source ~/.aliases
+source ~.config/zsh/.zsh-aliases
 source ~/.exports
 . /usr/local/opt/asdf/libexec/asdf.sh
