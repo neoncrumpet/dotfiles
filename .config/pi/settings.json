@@ -1,0 +1,10 @@
+{
+  "defaultProvider": "github-copilot",
+  "steeringMode": "all",
+  "hideThinkingBlock": true,
+  "defaultTools": [
+    "+codemode"
+  ],
+  "lastChangelogVersion": "1.10.0",
+  "defaultModel": "gemini-4-neon"
+}
